@@ -1,0 +1,8 @@
+**/.next
+**/dist
+**/node_modules
+**/.env*
+**/.turbo
+**/.vercel
+**/.DS_Store
+**/cookies.json
